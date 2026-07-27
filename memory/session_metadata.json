@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "SAMPLEIDS.csv",
+    "quality_score": 94.4,
+    "n_rows": 20,
+    "n_cols": 12,
+    "summary_text": "SAMPLEIDS.csv: 20 rows, 12 columns, quality score 94.4. The dataset consists of 20 rows and 12 columns, with a mix of integer, float, and string data types. Notably, the 'SNO' and 'REGNO' columns are perfectly correlated, with a correlation coefficient of 1.0, suggesting a direct relationship between these two columns. The marks columns ('M1', 'M2', 'M3', 'M4') exhibit strong correlations with each other, with 'M1' and 'M4' having the highest correlation of 0.971. The 'GENDER' column is skewed, with 14 males and 6 females, and the 'ADDRESS' column has a varied distribution, with 'KANCHIPURAM' being the most common address, appearing 8 times. Overall, the dataset suggests a strong relationship between the marks columns and a potential bias in the gender distribution.",
+    "timestamp": "2026-07-27 10:42:29"
+  },
+  {
+    "filename": "SAMPLEIDS.csv",
+    "quality_score": 94.4,
+    "n_rows": 20,
+    "n_cols": 12,
+    "summary_text": "SAMPLEIDS.csv: 20 rows, 12 columns, quality score 94.4. The dataset consists of 20 rows and 12 columns, with a mix of integer, float, and string data types. Notably, the 'SNO' and 'REGNO' columns are perfectly correlated, with a correlation coefficient of 1.0, suggesting a direct relationship between these two columns. The marks columns ('M1', 'M2', 'M3', and 'M4') exhibit strong correlations with each other, with 'M1' and 'M4' having the highest correlation of 0.971. The 'GENDER' column is skewed, with 14 males and 6 females, and the 'ADDRESS' column is also unevenly distributed, with 'KANCHIPURAM' being the most common address, appearing 8 times. The 'TOTAL' column, which likely represents the total marks, has a wide range of values, from 0 to 383, with a mean of 284 and a standard deviation of 90.8, indicating significant variability in student performance.",
+    "timestamp": "2026-07-27 11:08:53"
+  }
+]
